@@ -1,39 +1,38 @@
 {
  "actions": [],
- "creation": "2020-03-19 12:34:01.500390",
+ "creation": "2021-09-02 14:54:49.033512",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
-  "cost_center",
-  "percentage_allocation"
+  "key",
+  "value"
  ],
  "fields": [
   {
-   "fieldname": "cost_center",
-   "fieldtype": "Link",
+   "fieldname": "key",
+   "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Cost Center",
-   "options": "Cost Center",
+   "label": "Key",
    "reqd": 1
   },
   {
-   "fieldname": "percentage_allocation",
-   "fieldtype": "Float",
+   "fieldname": "value",
+   "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Percentage Allocation",
+   "label": "Value",
    "reqd": 1
   }
  ],
+ "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2020-03-19 12:54:43.674655",
+ "modified": "2021-11-03 19:14:55.889037",
  "modified_by": "Administrator",
  "module": "Accounts",
- "name": "Distributed Cost Center",
+ "name": "Currency Exchange Settings Details",
  "owner": "Administrator",
  "permissions": [],
- "quick_entry": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
  "track_changes": 1
